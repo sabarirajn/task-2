@@ -1,0 +1,124 @@
+'''
+x=int(input("enter the number:"))
+y=int(input("enter the number:"))
+z=int(input("enter the number:"))
+if (y<x) and (x>y):
+    biggest=x
+elif(y>z):
+    biggest=y
+else:
+    biggest = z
+print("biggest number is",biggest)
+
+x=int(input("enter the number:"))
+y=int(input("enter the number:"))
+z=int(input("enter the number:"))
+if (y>x) and (x<y):
+    smallest=x
+elif(y<z):
+    smallest=y
+else:
+    smallest = z
+print("smallest number is",smallest)
+
+x=int(input("enter the number:"))
+if(x>0):
+    print("positive")
+elif(x<0):
+    print("negative")
+elif(x==0):
+    print("zero")
+else:
+    print(" ")
+
+
+x=int(input("enter the number:"))
+if(0<x<=5):
+    y=x*40
+    print("fine amount:",y)
+elif(6<=x<=10):
+    y=x*65
+    print("fine amount",y)
+elif(x>10):
+    y=x*80
+    print("fine amount",y)
+    
+x=int(input("enter the number:"))
+y=int(input("enter the number:"))
+if (x+y):
+    print("sum of the digits:",x+y)
+elif(x-y):
+    print("subtract of the digits:",x-y)
+elif(x*y):
+    print("multiple of the digits:",x*y)
+elif(x/y):
+    print("divide of the digits:",x/y)
+else:
+    print(" ")
+
+x=int(input("enter the number:"))
+y=int(input("enter the number:"))
+option=input("enter the option('+','-','*','/')")
+if option=='+':
+    s=x+y
+    print(s)
+elif option=='-':
+    s=x-y
+    print(s)
+elif option=='*':
+    s=x*y
+    print(s)
+elif option=='/':
+    s=x/y
+    print(s)
+
+x=int(input("enter the number:"))
+if (x%5==0):
+    print("multiple of 5")
+elif(x%3==0):
+    print("multiple of 3")
+elif(x%7==0):
+    print("multiple of 7")
+else:
+    print("none")
+
+
+x=int(input("enter the number:"))
+booking=input("the way of delivery(e,o)")
+
+if (x<=100) and booking=="o":
+    print("cost of the booking=$50")
+elif(x<=100) and booking=="e":
+    print("cost of the booking=$100")
+elif(101>=x<=500) and booking=="o":
+    print("cost of the booking=$150")
+elif(101>=x<=500) and booking=="e":
+    print("cost of the booking=$200")
+elif(501>=x<=1000) and booking=="o":
+    print("cost of the booking=$210")
+elif(501>=x<=1000) and booking=="e":
+    print("cost of the booking=$250")
+elif(x>=1000) and booking=="o":
+    print("cost of the booking=$250")
+elif(x>=1000) and booking=="e":
+    print("cost of the booking=$300")
+else:
+    print(" ")
+
+price=int(input("enter the price"))
+print("price of the laptop",price)
+if (price<=50000):
+    print("no discount")
+elif(50001>=price<100000):
+    d=(price//100)*10
+    print("discounted price",d)
+    print("total price of laptop",price-d)
+elif(100001>=price<150000):
+    d=(price//100)*15
+    print("discounted price",d)
+    print("total price of laptop",price-d)
+elif(price>=150001):
+    d=(price//100)*20
+    print("discounted price",d)
+    print("total price of laptop",price-d)
+'''
